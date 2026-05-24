@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "CS Quiz Generator",
+  "version": "2.0",
+  "description": "Beautiful Computer Science Quiz Generator using Free API",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CS Quiz"
+  },
+  "permissions": []
+}
